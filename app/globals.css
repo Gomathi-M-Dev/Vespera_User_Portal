@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --font-heading: var(--font-playfair);
+  --font-body: var(--font-raleway);
+
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-raleway);
+}
+
+.login {
+  background-color: rgba(255, 228, 196, 0.89);
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade-up {
+    animation: fadeUp 0.7s ease-out both;
+}
+
+.animation-delay-100 {
+    animation-delay: 100ms;
+}
+
+.animation-delay-200 {
+    animation-delay: 200ms;
+}
+
+.animation-delay-300 {
+    animation-delay: 300ms;
+}
+
+.animate-dashboard {
+    animation: fadeUp 0.6s ease-out both;
+}
+
+.dashboard-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(16, 27, 53, 0.10);
+    border-color: #BFDBFE;
+}
+
+.dashboard-button {
+    transition: all 0.25s ease;
+}
+
+.dashboard-button:hover {
+    transform: translateY(-2px);
+}
+
+
+
+@media (prefers-reduced-motion: reduce) {
+    .animate-fade-up,
+    .animate-dashboard {
+        animation: none;
+    }
+
+    .dashboard-card,
+    .dashboard-button {
+        transition: none;
+    }
+}

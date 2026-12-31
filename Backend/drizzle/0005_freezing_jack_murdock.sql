@@ -1,0 +1,1 @@
+ALTER TABLE "support_messages" ADD COLUMN "sender_type" varchar(20) DEFAULT 'customer' NOT NULL;
